@@ -47,6 +47,9 @@ The smoothing capacitor is connected across the rectifier output. The capacitor 
 5. Stable Regulated DC Output
 The Zener diode regulator and load are connected. A stable regulated DC output is obtained at the load.
 ________________________________________
+<img width="1087" height="662" alt="Screenshot 2026-09-08 135526" src="https://github.com/user-attachments/assets/4d000a6e-8d20-4ab0-9d04-61a79bd15692" />
+<img width="926" height="502" alt="Screenshot 2026-09-08 135513" src="https://github.com/user-attachments/assets/a3ce5e2f-3fdd-4dab-baac-42692314f616" />
+
 Result
 
 
